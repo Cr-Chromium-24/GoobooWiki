@@ -1,7 +1,6 @@
 [
   {
     "名称": "damage",
-    "subfeature": "0",
     "scalesWithGL": "true",
     "minGL": "25",
     "effect": "伤害*｛${(1.01)}^{lvl}$｝",
@@ -9,7 +8,6 @@
   },
   {
     "名称": "oreAluminiumCap",
-    "subfeature": "0",
     "scalesWithGL": "true",
     "minGL": "40",
     "effect": "铝矿石容量+｛$lvl  \\cdot  8$｝",
@@ -17,7 +15,6 @@
   },
   {
     "名称": "oreGain",
-    "subfeature": "0",
     "scalesWithGL": "true",
     "minGL": "50",
     "effect": "矿石增益*｛$lvl  \\cdot  0.01 + 1$｝",
@@ -25,7 +22,6 @@
   },
   {
     "名称": "oreCopperCap",
-    "subfeature": "0",
     "scalesWithGL": "true",
     "minGL": "55",
     "effect": "铜矿石容量+｛$lvl  \\cdot  4$｝",
@@ -33,7 +29,6 @@
   },
   {
     "名称": "scrapGain",
-    "subfeature": "0",
     "scalesWithGL": "true",
     "minGL": "75",
     "effect": "废料增益*｛${(1.01)}^{lvl}$｝",
@@ -41,7 +36,6 @@
   },
   {
     "名称": "oreTinCap",
-    "subfeature": "0",
     "scalesWithGL": "true",
     "minGL": "75",
     "effect": "锡矿石容量+｛$lvl  \\cdot  3$｝",
@@ -49,7 +43,6 @@
   },
   {
     "名称": "scrapCap",
-    "subfeature": "0",
     "scalesWithGL": "true",
     "minGL": "100",
     "effect": "废料容量*｛${(1.01)}^{lvl}$｝",
@@ -57,7 +50,6 @@
   },
   {
     "名称": "oreIronCap",
-    "subfeature": "0",
     "scalesWithGL": "true",
     "minGL": "105",
     "effect": "铁矿石容量+｛$lvl  \\cdot  2$｝",
@@ -65,7 +57,6 @@
   },
   {
     "名称": "oreTitaniumCap",
-    "subfeature": "0",
     "scalesWithGL": "true",
     "minGL": "145",
     "effect": "钛矿石容量+｛$lvl$｝",
@@ -73,7 +64,6 @@
   },
   {
     "名称": "emberCap",
-    "subfeature": "0",
     "scalesWithGL": "true",
     "minGL": "160",
     "effect": "余烬容量+｛$lvl  \\cdot  2$｝",
@@ -81,7 +71,6 @@
   },
   {
     "名称": "corrosiveFumesUncap",
-    "subfeature": "0",
     "scalesWithGL": "",
     "minGL": "175",
     "effect": "腐蚀性烟雾无最大等级｛$lvl >= 1$｝",
@@ -89,7 +78,6 @@
   },
   {
     "名称": "orePlatinumCap",
-    "subfeature": "0",
     "scalesWithGL": "true",
     "minGL": "200",
     "effect": "铂矿石容量+｛$lvl$｝",
@@ -97,7 +85,6 @@
   },
   {
     "名称": "oreIridiumCap",
-    "subfeature": "0",
     "scalesWithGL": "true",
     "minGL": "285",
     "effect": "铱矿石容量+｛$lvl$｝",
@@ -105,7 +92,6 @@
   },
   {
     "名称": "oreOsmiumCap",
-    "subfeature": "0",
     "scalesWithGL": "true",
     "minGL": "375",
     "effect": "锇矿石容量+｛$lvl$｝",
@@ -113,7 +99,6 @@
   },
   {
     "名称": "oreLeadCap",
-    "subfeature": "0",
     "scalesWithGL": "true",
     "minGL": "475",
     "effect": "铅矿石容量+｛$lvl$｝",
@@ -121,7 +106,6 @@
   },
   {
     "名称": "damage2",
-    "subfeature": "1",
     "scalesWithGL": "true",
     "minGL": "25",
     "effect": "伤害*｛${(1.01)}^{lvl}$｝",
@@ -129,7 +113,6 @@
   },
   {
     "名称": "scrapCap2",
-    "subfeature": "1",
     "scalesWithGL": "true",
     "minGL": "50",
     "effect": "废料容量*｛${(1.01)}^{lvl}$｝",
@@ -137,7 +120,6 @@
   },
   {
     "名称": "smokeCap",
-    "subfeature": "1",
     "scalesWithGL": "true",
     "minGL": "75",
     "effect": "烟雾容量*｛$lvl  \\cdot  0.01 + 1$｝",
@@ -145,7 +127,6 @@
   },
   {
     "名称": "scrapGain2",
-    "subfeature": "1",
     "scalesWithGL": "true",
     "minGL": "100",
     "effect": "废料增益*｛${(1.01)}^{lvl}$｝",
@@ -153,7 +134,6 @@
   },
   {
     "名称": "smokeGain",
-    "subfeature": "1",
     "scalesWithGL": "true",
     "minGL": "125",
     "effect": "烟雾增益*｛$lvl  \\cdot  0.01 + 1$｝",

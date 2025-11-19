@@ -40,6 +40,7 @@ const IGNORE_COLUMNS_RAW = [
     'Color',//***需还原
     'note',
     'found',
+    'subfeature',
 ];
 const IGNORE_COLUMNS = IGNORE_COLUMNS_RAW.map(col => col.toLowerCase());
 

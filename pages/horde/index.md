@@ -16,6 +16,11 @@ const tables = [
   //   data: dataProduct,           // 绑定的数据
   // },
   {
+    id: 'modules-horde-upgrade-table',
+    title: '升级',
+    data: dataMap['modules/horde/upgrade']
+  },
+  {
     id: 'modules-horde-upgradePrestige-table',
     title: '声望升级',
     data: dataMap['modules/horde/upgradePrestige']
@@ -30,6 +35,11 @@ const tables = [
     title: '升级-战斗通行证',
     data: dataMap['modules/horde/upgrade2']
   },
+  // {
+  //   id: 'modules-horde-fighterClass-adventurer-table',
+  //   title: '职业-冒险家',
+  //   data: dataMap['modules/horde/fighterClass/adventurer']
+  // },
   // {
   //   id: 'modules-horde-trinket-table',
   //   title: '饰品',

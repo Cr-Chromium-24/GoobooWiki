@@ -1,7 +1,6 @@
 [
   {
     "名称": "redGain",
-    "subfeature": "0",
     "scalesWithGL": "true",
     "minGL": "20",
     "maxGL": "119",
@@ -9,7 +8,6 @@
   },
   {
     "名称": "converterCap",
-    "subfeature": "0",
     "scalesWithGL": "true",
     "minGL": "40",
     "maxGL": "139",
@@ -17,7 +15,6 @@
   },
   {
     "名称": "shapeGain",
-    "subfeature": "0",
     "scalesWithGL": "true",
     "minGL": "60",
     "maxGL": "",
@@ -25,7 +22,6 @@
   },
   {
     "名称": "packageCap",
-    "subfeature": "0",
     "scalesWithGL": "true",
     "minGL": "80",
     "maxGL": "178",
@@ -33,7 +29,6 @@
   },
   {
     "名称": "drumCap",
-    "subfeature": "0",
     "scalesWithGL": "true",
     "minGL": "100",
     "maxGL": "190",
@@ -41,7 +36,6 @@
   },
   {
     "名称": "canvasSpeed",
-    "subfeature": "0",
     "scalesWithGL": "true",
     "minGL": "120",
     "maxGL": "219",

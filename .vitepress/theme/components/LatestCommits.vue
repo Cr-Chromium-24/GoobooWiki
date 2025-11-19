@@ -2,7 +2,9 @@
 <template>
   <div class="latest-commits-container">
     <h3>最近更新</h3>
-    <span style="color:red">注意:近期游戏版本更新，wiki的部分内容可能只适用于旧版本</span>
+    <div class="warning-banner">
+      <p><strong>注意：</strong>近期游戏版本更新，Wiki的部分内容可能只适用于旧版本。</p>
+    </div>
     <div v-if="loading" class="loading-state">正在加载提交记录...</div>
     <div v-if="error" class="error-state">无法加载更新记录：{{ error }}</div>
     <ul v-if="commits.length > 0" class="commit-list">
@@ -73,7 +75,7 @@ onMounted(async () => {
   }
 });
 </script>
-
+<!--
 <style scoped>
 /* 为这个组件添加一些美化样式 */
 .latest-commits-container {
@@ -118,5 +120,128 @@ onMounted(async () => {
 }
 .error-state {
   color: var(--vp-c-red-1);
+}
+</style>
+ -->
+
+ <style scoped>
+.latest-commits-container {
+  margin-top: 3rem;
+  padding: 1.5rem 2rem;
+  border-radius: 12px;
+  background-color: var(--vp-c-bg-alt); /* 使用交替背景色，与卡片区分 */
+  border: 1px solid var(--vp-c-divider);
+}
+
+.header-row h3 {
+  margin: 0 0 1rem 0;
+  font-size: 1.2rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+/* 警告条样式 */
+.warning-banner {
+  background-color: var(--vp-c-yellow-dimm); /* 柔和的黄色背景 */
+  border-left: 4px solid red;
+  padding: 0.8rem 1rem;
+  border-radius: 4px;
+  margin-bottom: 1.5rem;
+  font-size: 1rem;
+  color: var(--vp-c-yellow-text);
+}
+.warning-banner p {
+  margin: 0;
+  line-height: 1.4;
+}
+
+/* 时间轴样式 */
+.timeline {
+  position: relative;
+  padding-left: 0.5rem;
+}
+
+/* 左侧竖线 */
+.timeline::before {
+  content: '';
+  position: absolute;
+  left: 6px;
+  top: 5px;
+  bottom: 5px;
+  width: 2px;
+  background: var(--vp-c-divider);
+}
+
+.timeline-item {
+  position: relative;
+  padding-left: 1.5rem;
+  margin-bottom: 1.2rem;
+}
+.timeline-item:last-child {
+  margin-bottom: 0;
+}
+
+/* 时间轴圆点 */
+.timeline-marker {
+  position: absolute;
+  left: 0;
+  top: 6px;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--vp-c-bg);
+  border: 3px solid var(--vp-c-brand);
+  z-index: 1;
+}
+
+.timeline-content {
+  display: flex;
+  flex-direction: column;
+}
+
+.commit-message {
+  font-weight: 500;
+  color: var(--vp-c-text-1);
+  text-decoration: none;
+  transition: color 0.2s;
+  font-size: 0.95rem;
+  /* cursor: pointer; */
+}
+.commit-message:hover {
+  color: var(--vp-c-brand);
+}
+
+.commit-meta {
+  font-size: 0.8rem;
+  color: var(--vp-c-text-3);
+  margin-top: 0.2rem;
+}
+
+.divider {
+  margin: 0 0.4rem;
+}
+
+/* Loading 动画 */
+.loading-state {
+  color: var(--vp-c-text-2);
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.spinner {
+  width: 16px;
+  height: 16px;
+  border: 2px solid var(--vp-c-divider);
+  border-top-color: var(--vp-c-brand);
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+@keyframes spin { to { transform: rotate(360deg); } }
+
+.error-state {
+  color: var(--vp-c-danger-1);
+  font-size: 0.9rem;
 }
 </style>

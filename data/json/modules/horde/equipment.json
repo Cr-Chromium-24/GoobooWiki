@@ -2,7 +2,6 @@
   {
     "名称": "dagger",
     "findZone": "0",
-    "found": "true",
     "price": "${(10)}^{lvl - 1}  \\cdot  15$",
     "stats": "$[{ isPositive: true, type: '+', name: '攻击', value: lvl  \\cdot  5 + 5 }]$",
     "激活的卡片": "$[{ type: 'buff', value: 40, effect: [{ type: '+', name: '攻击', value: lvl  \\cdot  7 + 28 }] }]$",
@@ -21,7 +20,6 @@
   {
     "名称": "shirt",
     "findZone": "0",
-    "found": "true",
     "price": "${(10)}^{lvl - 1}  \\cdot  15$",
     "stats": "$[{ isPositive: true, type: '+', name: '生命值', value: lvl  \\cdot  1000 + 1000 }]$",
     "激活的卡片": "$[{ type: 'heal', value: 0.225, int: 0.01 }]$",
@@ -40,7 +38,6 @@
   {
     "名称": "guardianAngel",
     "findZone": "5",
-    "found": "",
     "price": "${(1000)}^{lvl - 1}  \\cdot  100$",
     "stats": "$[{ isPositive: true, type: '+', name: '复活', value: 1 }]$",
     "激活的卡片": "$[{ type: 'reviveAll', value: null }]$",
@@ -59,7 +56,6 @@
   {
     "名称": "milkCup",
     "findZone": "6",
-    "found": "",
     "price": "${(100)}^{lvl - 1}  \\cdot  25$",
     "stats": "$[{ isPositive: true, type: ' \\cdot ', name: '骨头增益', value: 1.2 }]$",
     "激活的卡片": "$[{ type: '骨头', value: 17.9 + lvl  \\cdot  1.1 }]$",
@@ -78,7 +74,6 @@
   {
     "名称": "starShield",
     "findZone": "8",
-    "found": "",
     "price": "${(100)}^{lvl - 1}  \\cdot  80$",
     "stats": "$[{ isPositive: true, type: '+', name: '分裂盾', value: lvl + 9 }]$",
     "激活的卡片": "$[{ type: 'stun', value: 8 }]$",
@@ -97,7 +92,6 @@
   {
     "名称": "longsword",
     "findZone": "10",
-    "found": "",
     "price": "${(100)}^{lvl - 1}  \\cdot  40$",
     "stats": "$[{ isPositive: true, type: '+', name: '暴击率', value: 0.2 }, { isPositive: true, type: '+', name: '暴击伤害', value: 0.3 }]$",
     "激活的卡片": "$[{ type: 'damagePhysic', value: 7.5, str: 0.1, canCrit: 0.1  \\cdot  lvl }]$",
@@ -116,7 +110,6 @@
   {
     "名称": "boots",
     "findZone": "12",
-    "found": "",
     "price": "${(10)}^{lvl - 1}  \\cdot  75$",
     "stats": "$[{ isPositive: true, type: '+', name: '先发制人', value: lvl  \\cdot  0.15 + 2.85 }]$",
     "激活的卡片": "$[{ type: 'damageMagic', value: 4.5, int: 0.08 }, { type: 'heal', value: 0.03, int: 0.002 }]$",
@@ -135,7 +128,6 @@
   {
     "名称": "三叶草",
     "findZone": "14",
-    "found": "",
     "price": "${(10)}^{lvl - 1}  \\cdot  100$",
     "stats": "$[{ isPositive: true, type: ' \\cdot ', name: '装备几率', value: lvl  \\cdot  0.05 + getDiminishing(stacks)  \\cdot  0.05 + 1.05 }]$",
     "激活的卡片": "$[{ type: 'addStack', value: null }]$",
@@ -154,7 +146,6 @@
   {
     "名称": "liver",
     "findZone": "15",
-    "found": "",
     "price": "${(100)}^{lvl - 1}  \\cdot  120$",
     "stats": "$[{ isPositive: true, type: ' \\cdot ', name: '怪物零件增益', value: 1.2 }]$",
     "激活的卡片": "$[{ type: '怪物零件', value: 97.5 + lvl  \\cdot  2.5 }]$",
@@ -173,7 +164,6 @@
   {
     "名称": "fireOrb",
     "findZone": "16",
-    "found": "",
     "price": "${(10)}^{lvl - 1}  \\cdot  150$",
     "stats": "$[{ isPositive: true, type: '+', name: '攻击', value: lvl  \\cdot  2 + 8 }, { isPositive: true, type: '+', name: '暴击伤害', value: 0.45 }, { isPositive: false, type: '+', name: '魔法伤害转换', value: 0.5 }]$",
     "激活的卡片": "$[{ type: 'damageMagic', value: 13.5, int: 0.18 }, { type: 'buff', value: 25, effect: [{ type: '+', name: '暴击率', value: 0.3 }] }]$",
@@ -192,7 +182,6 @@
   {
     "名称": "营火",
     "findZone": "18",
-    "found": "",
     "price": "${(10)}^{lvl - 1}  \\cdot  200$",
     "stats": "$[{ isPositive: true, type: '+', name: '生命值', value: lvl  \\cdot  600 + 900 }, { isPositive: true, type: '+', name: '恢复', value: 0.04 }]$",
     "激活的卡片": "$[{ type: 'heal', value: 0.65, int: 0.02 }, { type: 'buff', value: 210, effect: [{ type: '+', name: '恢复', value: 0.15 }] }]$",
@@ -211,7 +200,6 @@
   {
     "名称": "雪花",
     "findZone": "20",
-    "found": "",
     "price": "${(10)}^{lvl - 1}  \\cdot  300$",
     "stats": "$[{ isPositive: false, type: ' \\cdot ', name: '攻击', value: 1 / 1.6 }, { isPositive: true, type: ' \\cdot ', name: '生命值', value: 1.6 }, { isPositive: true, type: '+', name: '生命值', value: lvl  \\cdot  900 + 6100 }]$",
     "激活的卡片": "$[{ type: 'removeAttack', value: 0.4 }]$",
@@ -230,7 +218,6 @@
   {
     "名称": "oppressor",
     "findZone": "22",
-    "found": "",
     "price": "${(100)}^{lvl - 1}  \\cdot  360$",
     "stats": "$[{ isPositive: true, type: '+', name: '敌人开始冷却时间', value: 0.5 }]$",
     "激活的卡片": "$[{ type: 'silence', value: 10 }]$",
@@ -249,7 +236,6 @@
   {
     "名称": "meatShield",
     "findZone": "23",
-    "found": "",
     "price": "${(100)}^{lvl - 1}  \\cdot  400$",
     "stats": "$[{ isPositive: true, type: ' \\cdot ', name: '受到的物理伤害', value: 1 / (lvl  \\cdot  0.1 + 1.15) }, { isPositive: false, type: '+', name: '受到的魔法伤害', value: 0.3 }, { isPositive: false, type: '+', name: '受到的生物伤害', value: 0.3 }]$",
     "激活的卡片": "$[{ type: 'buff', value: 5, effect: [{ type: ' \\cdot ', name: '受到的物理伤害', value: 0 }] }]$",
@@ -268,7 +254,6 @@
   {
     "名称": "corruptEye",
     "findZone": "25",
-    "found": "",
     "price": "${(1000)}^{lvl - 1}  \\cdot  5000$",
     "stats": "$[{ isPositive: true, type: '+', name: '稀有战利品时间', value: -20 }]$",
     "激活的卡片": "$[{ type: 'damageBio', value: 4.25 + lvl  \\cdot  0.25, int: 0.1 }, { type: 'poison', value: 0.2, int: 0.01 }]$",
@@ -287,7 +272,6 @@
   {
     "名称": "巫师帽",
     "findZone": "27",
-    "found": "",
     "price": "${(10)}^{lvl - 1}  \\cdot  1500$",
     "stats": "$[{ isPositive: true, type: '+', name: '攻击', value: lvl  \\cdot  4 + 28 }, { isPositive: true, type: '+', name: '造成的魔法伤害', value: 0.15 }]$",
     "激活的卡片": "$[{ type: 'damageMagic', value: 25, int: 0.4 }]$",
@@ -306,7 +290,6 @@
   {
     "名称": "redStaff",
     "findZone": "30",
-    "found": "",
     "price": "${(10)}^{lvl - 1}  \\cdot  2500$",
     "stats": "$[{ isPositive: true, type: '+', name: '攻击', value: lvl  \\cdot  5 + getDiminishing(stacks)  \\cdot  5 + 5 }]$",
     "激活的卡片": "$[{ type: 'addStack', value: null }]$",
@@ -325,7 +308,6 @@
   {
     "名称": "brokenStopwatch",
     "findZone": "31",
-    "found": "",
     "price": "${(100)}^{lvl - 1}  \\cdot  3000$",
     "stats": "$[{ isPositive: false, type: ' \\cdot ', name: '怀旧之情', value: 0 }]$",
     "激活的卡片": "$[{ type: 'stun', value: 7 + lvl }]$",
@@ -344,7 +326,6 @@
   {
     "名称": "marblePillar",
     "findZone": "33",
-    "found": "",
     "price": "${(10)}^{lvl - 1}  \\cdot  4000$",
     "stats": "$[{ isPositive: false, type: ' \\cdot ', name: '造成的魔法伤害', value: 0.25 }, { isPositive: true, type: ' \\cdot ', name: '受到的魔法伤害', value: 1 / (lvl  \\cdot  0.05 + 2.2) }, { isPositive: true, type: '+', name: '分裂盾', value: 8 }]$",
     "激活的卡片": "$[{ type: 'maxdamagePhysic', value: 0.05, str: 0.0004 }, { type: 'divisionShield', value: 8 }, { type: 'stun', value: 3 }]$",
@@ -363,7 +344,6 @@
   {
     "名称": "rainbowStaff",
     "findZone": "35",
-    "found": "",
     "price": "${(100)}^{lvl - 1}  \\cdot  6000$",
     "stats": "$[{ isPositive: false, type: ' \\cdot ', name: '攻击', value: 1 / 1.15 }, { isPositive: false, type: '+', name: '魔法伤害转换', value: 1 }, { isPositive: false, type: '+', name: '生物伤害转换', value: 1 }]$",
     "激活的卡片": "$[{ type: 'damagePhysic', value: lvl  \\cdot  0.05 + 1.75 }, { type: 'damageMagic', value: lvl  \\cdot  0.05 + 1.75 }, { type: 'damageBio', value: lvl  \\cdot  0.05 + 1.75 }]$",
@@ -382,7 +362,6 @@
   {
     "名称": "毒素",
     "findZone": "37",
-    "found": "",
     "price": "${(10)}^{lvl - 1}  \\cdot  7000$",
     "stats": "$[{ isPositive: true, type: '+', name: '中毒', value: 0.02 }, { isPositive: false, type: '+', name: '生物伤害转换', value: 0.5 }]$",
     "激活的卡片": "$[{ type: 'poison', value: lvl  \\cdot  0.01 + 0.19, int: 0.01 }]$",
@@ -401,7 +380,6 @@
   {
     "名称": "cleansingSpring",
     "findZone": "40",
-    "found": "",
     "price": "${(100)}^{lvl - 1}  \\cdot  10K$",
     "stats": "$[{ isPositive: true, type: '+', name: '状态抗性', value: 1 }]$",
     "激活的卡片": "$[{ type: 'removeStun', value: null }]$",
@@ -420,7 +398,6 @@
   {
     "名称": "toxicSword",
     "findZone": "43",
-    "found": "",
     "price": "${(10)}^{lvl - 1}  \\cdot  12K$",
     "stats": "$[{ isPositive: true, type: '+', name: '攻击', value: lvl  \\cdot  8 + 76 }, { isPositive: false, type: ' \\cdot ', name: '暴击伤害', value: 0.8 }]$",
     "激活的卡片": "$[{ type: 'damageBio', value: 2.6, int: 0.05 }, { type: 'poison', value: 0.1, int: 0.005 }]$",
@@ -439,7 +416,6 @@
   {
     "名称": "幸运符",
     "findZone": "45",
-    "found": "",
     "price": "${(1000)}^{lvl - 1}  \\cdot  15K$",
     "stats": "$[{ isPositive: false, type: ' \\cdot ', name: '腐败的灵魂增益', value: 1 / 1.5 }, { isPositive: true, type: '+', name: '传家宝几率', value: lvl  \\cdot  0.001 + 0.004 }]$",
     "激活的卡片": "$[{ type: 'heal', value: 1 }, { type: 'antidote', value: 1 }, { type: 'removeStun', value: null }]$",
@@ -458,7 +434,6 @@
   {
     "名称": "mailbreaker",
     "findZone": "46",
-    "found": "",
     "price": "${(10)}^{lvl - 1}  \\cdot  18K$",
     "stats": "$[{ isPositive: true, type: '+', name: '攻击', value: lvl  \\cdot  3 + 21 }, { isPositive: true, type: '+', name: '破盾', value: 1 }]$",
     "激活的卡片": "$[{ type: 'removeDivisionShield', value: 1 }, { type: 'stun', value: 15 }]$",
@@ -477,7 +452,6 @@
   {
     "名称": "club",
     "findZone": "47",
-    "found": "",
     "price": "${(10)}^{lvl - 1}  \\cdot  20K$",
     "stats": "$[{ isPositive: true, type: '+', name: '攻击', value: lvl  \\cdot  10 + 110 }, { isPositive: true, type: ' \\cdot ', name: '攻击', value: 1.2 }, { isPositive: false, type: ' \\cdot ', name: '暴击率', value: 0 }, { isPositive: false, type: ' \\cdot ', name: '暴击伤害', value: 0 }]$",
     "激活的卡片": "$[{ type: 'damagePhysic', value: 7.35, str: 0.12 }]$",
@@ -496,7 +470,6 @@
   {
     "名称": "goldenStaff",
     "findZone": "49",
-    "found": "",
     "price": "${(100)}^{lvl - 1}  \\cdot  24K$",
     "stats": "$[{ isPositive: true, type: '+', name: '法术之刃', value: lvl  \\cdot  0.05 + 0.55 }, { isPositive: false, type: '+', name: '魔法伤害转换', value: 0.5 }]$",
     "激活的卡片": "$[{ type: 'damagePhysic', value: 0.8, str: 0.04 }, { type: 'damageMagic', value: 3.4, int: 0.08 }]$",
@@ -515,7 +488,6 @@
   {
     "名称": "mace",
     "findZone": "51",
-    "found": "",
     "price": "${(100)}^{lvl - 1}  \\cdot  28K$",
     "stats": "$[{ isPositive: true, type: '+', name: '暴击率', value: 0.2 }, { isPositive: false, type: '+', name: '物理伤害转换', value: 2.5 }, { isPositive: true, type: '+', name: '造成的物理伤害', value: 0.15 }]$",
     "激活的卡片": "$[{ type: 'damagePhysic', value: lvl  \\cdot  0.25 + 4.5, str: 0.1 }, { type: 'stun', value: 3 }]$",
@@ -534,7 +506,6 @@
   {
     "名称": "scissors",
     "findZone": "53",
-    "found": "",
     "price": "${(100)}^{lvl - 1}  \\cdot  35K$",
     "stats": "$[{ isPositive: true, type: '+', name: '切割', value: 0.02 }, { isPositive: false, type: '+', name: '生物伤害转换', value: 0.5 }]$",
     "激活的卡片": "$[{ type: 'damagePhysic', value: lvl  \\cdot  0.2 + 2.3, str: 0.04 }, { type: 'maxdamageBio', value: 0.05, int: 0.0004 }]$",
@@ -553,7 +524,6 @@
   {
     "名称": "cat",
     "findZone": "55",
-    "found": "",
     "price": "${(10)}^{lvl - 1}  \\cdot  45K$",
     "stats": "$[{ isPositive: false, type: ' \\cdot ', name: '生命值', value: 1 / 3 }, { isPositive: true, type: '+', name: '复活', value: 8 }, { isPositive: true, type: ' \\cdot ', name: '恢复', value: 4 }]$",
     "激活的卡片": "$[{ type: '骨头', value: 51 + lvl  \\cdot  3 }]$",
@@ -572,7 +542,6 @@
   {
     "名称": "healthyFruit",
     "findZone": "57",
-    "found": "",
     "price": "${(10)}^{lvl - 1}  \\cdot  55K$",
     "stats": "$[{ isPositive: false, type: ' \\cdot ', name: '暴击率', value: 0.5 }, { isPositive: true, type: ' \\cdot ', name: '受到的生物伤害', value: 1 / 2.5 }, { isPositive: true, type: '+', name: '恢复', value: 0.03 }]$",
     "激活的卡片": "$[{ type: 'heal', value: 0.01  \\cdot  lvl + 0.44, int: 0.02 }, { type: 'removeStun', value: null }, { type: 'stun', value: 20 }]$",
@@ -591,7 +560,6 @@
   {
     "名称": "deadBird",
     "findZone": "60",
-    "found": "",
     "price": "${(100)}^{lvl - 1}  \\cdot  85K$",
     "stats": "$[{ isPositive: true, type: '+', name: '中毒', value: 0.125 }, { isPositive: false, type: ' \\cdot ', name: '攻击', value: 0.25 }, { isPositive: true, type: '+', name: '造成的生物伤害', value: 0.15 }]$",
     "激活的卡片": "$[{ type: 'heal', value: 0.14 + lvl  \\cdot  0.0075, int: 0.008 }, { type: 'buff', value: 12, effect: [{ type: ' \\cdot ', name: '中毒', value: 2 }] }]$",
@@ -610,7 +578,6 @@
   {
     "名称": "shieldDissolver",
     "findZone": "61",
-    "found": "",
     "price": "${(100)}^{lvl - 1}  \\cdot  90K$",
     "stats": "$[{ isPositive: true, type: '+', name: '破盾', value: 3 }, { isPositive: false, type: ' \\cdot ', name: '生命值', value: 1 / 1.1 }, { isPositive: false, type: ' \\cdot ', name: '分裂盾', value: 0 }]$",
     "激活的卡片": "$[{ type: 'removeDivisionShield', value: 0.3 }]$",
@@ -629,7 +596,6 @@
   {
     "名称": "calmingPill",
     "findZone": "63",
-    "found": "",
     "price": "${(100)}^{lvl - 1}  \\cdot  100K$",
     "stats": "$[{ isPositive: true, type: 'bonus', name: '腐败', value: -0.09 - lvl  \\cdot  0.01 }, { isPositive: true, type: '+', name: '怀旧之情', value: 10 }]$",
     "激活的卡片": "$[{ type: 'removeAttack', value: 0.25 }, { type: 'stun', value: 50 }]$",
@@ -648,7 +614,6 @@
   {
     "名称": "cleansingFluid",
     "findZone": "65",
-    "found": "",
     "price": "${(10)}^{lvl - 1}  \\cdot  120K$",
     "stats": "$[{ isPositive: true, type: 'bonus', name: '腐败', value: -0.23 - lvl  \\cdot  0.02 }]$",
     "激活的卡片": "$[{ type: 'removeAttack', value: 0.1 }, { type: 'heal', value: 0.15, int: 0.007 }]$",
@@ -667,7 +632,6 @@
   {
     "名称": "forbiddenSword",
     "findZone": "67",
-    "found": "",
     "price": "${(10)}^{lvl - 1}  \\cdot  200K$",
     "stats": "$[{ isPositive: true, type: '+', name: '攻击', value: lvl  \\cdot  15 + 210 }, { isPositive: true, type: '+', name: '暴击率', value: 0.1 }, { isPositive: true, type: '+', name: '暴击伤害', value: 0.1 }, { isPositive: false, type: ' \\cdot ', name: '腐败', value: 1.15 }]$",
     "激活的卡片": "$[{ type: 'damagePhysic', value: 6.66, str: 0.0666, int: 0.0666 }]$",
@@ -686,7 +650,6 @@
   {
     "名称": "antidote",
     "findZone": "70",
-    "found": "",
     "price": "${(10)}^{lvl - 1}  \\cdot  250K$",
     "stats": "$[{ isPositive: true, type: '+', name: '生命值', value: lvl  \\cdot  750 + 8250 }, { isPositive: true, type: ' \\cdot ', name: '受到的生物伤害', value: 1 / 1.25 }]$",
     "激活的卡片": "$[{ type: 'antidote', value: 1 }]$",
@@ -705,7 +668,6 @@
   {
     "名称": "corruptedBone",
     "findZone": "73",
-    "found": "",
     "price": "${(100)}^{lvl - 1}  \\cdot  300K$",
     "stats": "$[{ isPositive: true, type: ' \\cdot ', name: '骨头增益', value: 2.25 }, { isPositive: true, type: ' \\cdot ', name: '怪物零件增益', value: 1.2 }, { isPositive: false, type: ' \\cdot ', name: '腐败', value: 1.15 }]$",
     "激活的卡片": "$[{ type: '骨头', value: 11.5 + lvl  \\cdot  0.5 }]$",
@@ -724,7 +686,6 @@
   {
     "名称": "plaguebringer",
     "findZone": "75",
-    "found": "",
     "price": "${(100)}^{lvl - 1}  \\cdot  400K$",
     "stats": "$[{ isPositive: true, type: ' \\cdot ', name: '腐败', value: 2 }]$",
     "激活的卡片": "$[{ type: 'removeAttack', value: 0.8 }, { type: 'silence', value: 90 }, { type: 'buff', value: 300, effect: [{ type: '+', name: '暴击率', value: 0.75 }, { type: '+', name: '暴击伤害', value: 3 }, { type: '+', name: '法术之刃', value: 6.5 }, { type: '+', name: '切割', value: 0.2 }, { type: '+', name: '破盾', value: 15 }, { type: '+', name: '状态抗性', value: 15 }, { type: '+', name: '恢复', value: 0.25 }] }]$",
@@ -743,7 +704,6 @@
   {
     "名称": "forbiddenShield",
     "findZone": "77",
-    "found": "",
     "price": "${(10)}^{lvl - 1}  \\cdot  500K$",
     "stats": "$[{ isPositive: true, type: '+', name: '生命值', value: lvl  \\cdot  750 + 6750 }, { isPositive: true, type: '+', name: '复活', value: 1 }, { isPositive: false, type: ' \\cdot ', name: '腐败', value: 1.15 }]$",
     "激活的卡片": "$[{ type: 'heal', value: 0.75, int: 0.03 }, { type: 'revive', value: 1 }]$",
@@ -762,7 +722,6 @@
   {
     "名称": "dangerShield",
     "findZone": "80",
-    "found": "",
     "price": "${(10)}^{lvl - 1}  \\cdot  550K$",
     "stats": "$[{ isPositive: true, type: '+', name: '生命值', value: lvl  \\cdot  450 + 4550 }, { isPositive: true, type: ' \\cdot ', name: '受到的物理伤害', value: 1 / 1.2 }, { isPositive: true, type: '+', name: '分裂盾', value: 1 }]$",
     "激活的卡片": "$[{ type: 'heal', value: 0.04, int: 0.002 }, { type: 'removeAttack', value: 0.02 }, { type: 'stun', value: 2 }]$",
@@ -781,7 +740,6 @@
   {
     "名称": "forbiddenToxin",
     "findZone": "83",
-    "found": "",
     "price": "${(100)}^{lvl - 1}  \\cdot  600K$",
     "stats": "$[{ isPositive: true, type: '+', name: '中毒', value: 0.05 }, { isPositive: false, type: ' \\cdot ', name: '腐败', value: 1.15 }]$",
     "激活的卡片": "$[{ type: 'poison', value: lvl  \\cdot  0.04 + 0.16, int: 0.01 }]$",
@@ -800,7 +758,6 @@
   {
     "名称": "glowingEye",
     "findZone": "85",
-    "found": "",
     "price": "${(100)}^{lvl - 1}  \\cdot  750K$",
     "stats": "$[{ isPositive: true, type: ' \\cdot ', name: '腐败的灵魂增益', value: 1.05 }, { isPositive: true, type: ' \\cdot ', name: '传家宝几率', value: 1.05 }, { isPositive: false, type: ' \\cdot ', name: '腐败', value: 1.15 }]$",
     "激活的卡片": "$[{ type: 'maxdamageBio', value: 0.12, int: 0.001 }, { type: 'damageBio', value: 5 + lvl  \\cdot  0.3 }]$",
@@ -819,7 +776,6 @@
   {
     "名称": "experimentalVaccine",
     "findZone": "87",
-    "found": "",
     "price": "${(1M)}^{lvl - 1}  \\cdot  1M$",
     "stats": "$[{ isPositive: false, type: ' \\cdot ', name: '攻击', value: 1 / 1.5 }, { isPositive: false, type: ' \\cdot ', name: '生命值', value: 1 / 1.5 }, { isPositive: true, type: ' \\cdot ', name: '腐败', value: 1 / 1.2 }]$",
     "激活的卡片": "$[{ type: 'buff', value: lvl  \\cdot  2 + 14, effect: [{ type: ' \\cdot ', name: '攻击', value: 1.5 }, { type: ' \\cdot ', name: '受到的物理伤害', value: 1 / 1.5 }, { type: ' \\cdot ', name: '受到的魔法伤害', value: 1 / 1.5 }, { type: ' \\cdot ', name: '受到的生物伤害', value: 1 / 1.5 }] }]$",
@@ -838,7 +794,6 @@
   {
     "名称": "glasses",
     "findZone": "90",
-    "found": "",
     "price": "${(100)}^{lvl - 1}  \\cdot  1.25M$",
     "stats": "$[{ isPositive: true, type: ' \\cdot ', name: '受到的魔法伤害', value: 1 / 1.75 }, { isPositive: false, type: '+', name: '受到的物理伤害', value: 0.3 }, { isPositive: false, type: '+', name: '受到的生物伤害', value: 0.3 }]$",
     "激活的卡片": "$[{ type: 'buff', value: 5, effect: [{ type: ' \\cdot ', name: '受到的魔法伤害', value: 0 }] }]$",
@@ -857,7 +812,6 @@
   {
     "名称": "microscope",
     "findZone": "93",
-    "found": "",
     "price": "${(10)}^{lvl - 1}  \\cdot  1.5M$",
     "stats": "$[{ isPositive: true, type: ' \\cdot ', name: '受到的生物伤害', value: 1 / 1.75 }, { isPositive: false, type: '+', name: '受到的物理伤害', value: 0.3 }, { isPositive: false, type: '+', name: '受到的魔法伤害', value: 0.3 }]$",
     "激活的卡片": "$[{ type: 'buff', value: 5, effect: [{ type: ' \\cdot ', name: '受到的生物伤害', value: 0 }] }]$",
@@ -876,7 +830,6 @@
   {
     "名称": "moltenShield",
     "findZone": "95",
-    "found": "",
     "price": "${(10)}^{lvl - 1}  \\cdot  1.8M$",
     "stats": "$[{ isPositive: true, type: '+', name: '生命值', value: lvl  \\cdot  1000 + getDiminishing(stacks)  \\cdot  1000 + 1000 }]$",
     "激活的卡片": "$[{ type: 'addStack', value: null }]$",
@@ -895,7 +848,6 @@
   {
     "名称": "cutter",
     "findZone": "97",
-    "found": "",
     "price": "${(10)}^{lvl - 1}  \\cdot  2.2M$",
     "stats": "$[{ isPositive: false, type: ' \\cdot ', name: '攻击', value: 1 / 2.5 }, { isPositive: true, type: '+', name: '切割', value: 0.05 }, { isPositive: false, type: ' \\cdot ', name: '恢复', value: 0.5 }]$",
     "激活的卡片": "$[{ type: 'maxdamageBio', value: 0.08, str: 0.0007 }, { type: 'damageBio', value: 1.68 + lvl  \\cdot  0.02, int: 0.03 }]$",
@@ -914,7 +866,6 @@
   {
     "名称": "书籍",
     "findZone": "100",
-    "found": "",
     "price": "${(10)}^{lvl - 1}  \\cdot  2.75M$",
     "stats": "$[{ isPositive: true, type: ' \\cdot ', name: '精通点数增益', value: lvl  \\cdot  0.03 + getDiminishing(stacks)  \\cdot  0.03 + 1.03 }]$",
     "激活的卡片": "$[{ type: 'addStack', value: null }]$",
@@ -933,7 +884,6 @@
   {
     "名称": "chocolateMilk",
     "findZone": "107",
-    "found": "",
     "price": "${(100)}^{lvl - 1}  \\cdot  4M$",
     "stats": "$[{ isPositive: true, type: ' \\cdot ', name: '骨头增益', value: lvl  \\cdot  0.01 + getApproaching(0.01, 0.3, stacks) + 1.09 }]$",
     "激活的卡片": "$[{ type: 'addStack', value: null }]$",
@@ -952,7 +902,6 @@
   {
     "名称": "bigHammer",
     "findZone": "114",
-    "found": "",
     "price": "${(100)}^{lvl - 1}  \\cdot  7M$",
     "stats": "$[{ isPositive: false, type: ' \\cdot ', name: '攻击', value: 1 / 1.2 }, { isPositive: true, type: '+', name: '暴击率', value: 0.15 }, { isPositive: true, type: '+', name: '暴击伤害', value: lvl  \\cdot  0.02 + 0.68 }]$",
     "激活的卡片": "$[{ type: 'damagePhysic', value: 18.5 }, { type: 'stun', value: 8 }, { type: 'silence', value: 25 }]$",
@@ -971,7 +920,6 @@
   {
     "名称": "spookyPumpkin",
     "findZone": "121",
-    "found": "",
     "price": "${(100)}^{lvl - 1}  \\cdot  12M$",
     "stats": "$[{ isPositive: true, type: '+', name: '状态抗性', value: 4 }, { isPositive: false, type: ' \\cdot ', name: '生命值', value: 1 / 1.25 }, { isPositive: false, type: '+', name: '受到的魔法伤害', value: 0.75 }]$",
     "激活的卡片": "$[{ type: 'heal', value: 0.1, int: 0.005 }, { type: 'antidote', value: 1 }, { type: 'removeStun', value: null }]$",
@@ -990,7 +938,6 @@
   {
     "名称": "strangeChemical",
     "findZone": "128",
-    "found": "",
     "price": "${(10)}^{lvl - 1}  \\cdot  20M$",
     "stats": "$[{ isPositive: true, type: ' \\cdot ', name: '怪物零件增益', value: lvl  \\cdot  0.01 + getApproaching(0.01, 0.3, stacks) + 1.09 }]$",
     "激活的卡片": "$[{ type: 'addStack', value: null }]$",
@@ -1009,7 +956,6 @@
   {
     "名称": "forbiddenHeartShield",
     "findZone": "135",
-    "found": "",
     "price": "${(10)}^{lvl - 1}  \\cdot  35M$",
     "stats": "$[{ isPositive: true, type: '+', name: '分裂盾', value: lvl  \\cdot  2 + 28 }, { isPositive: true, type: '+', name: '状态抗性', value: 6 }, { isPositive: false, type: ' \\cdot ', name: '腐败', value: 1.15 }]$",
     "激活的卡片": "$[{ type: 'heal', value: 0.12, int: 0.006 }, { type: 'divisionShield', value: lvl + 14 }]$",
@@ -1028,7 +974,6 @@
   {
     "名称": "cloudStaff",
     "findZone": "142",
-    "found": "",
     "price": "${(10)}^{lvl - 1}  \\cdot  60M$",
     "stats": "$[{ isPositive: true, type: '+', name: '先发制人', value: lvl  \\cdot  0.04 + 1.76 }, { isPositive: true, type: '+', name: '法术之刃', value: lvl  \\cdot  0.01 + 0.49 }, { isPositive: true, type: '+', name: '分裂盾', value: 5 }]$",
     "激活的卡片": "$[{ type: 'damageMagic', value: 3.65, int: 0.11 }, { type: 'divisionShield', value: 2 }]$",
@@ -1047,7 +992,6 @@
   {
     "名称": "secretWeapon",
     "findZone": "149",
-    "found": "",
     "price": "${(100)}^{lvl - 1}  \\cdot  110M$",
     "stats": "$[{ isPositive: true, type: '+', name: '中毒', value: 0.1 }, { isPositive: true, type: '+', name: '切割', value: 0.06 }, { isPositive: false, type: ' \\cdot ', name: '恢复', value: 0 }, { isPositive: false, type: ' \\cdot ', name: '分裂盾', value: 0 }, { isPositive: false, type: ' \\cdot ', name: '复活', value: 0 }]$",
     "激活的卡片": "$[{ type: 'poison', value: 24, str: 0.25, int: 0.25 }, { type: 'silence', value: lvl + 29 }, { type: 'buff', value: 35, effect: [{ type: '+', name: '切割', value: 0.1 }] }]$",
@@ -1066,7 +1010,6 @@
   {
     "名称": "炸弹",
     "findZone": "156",
-    "found": "",
     "price": "${(10)}^{lvl - 1}  \\cdot  175M$",
     "stats": "$[{ isPositive: true, type: ' \\cdot ', name: '攻击', value: 1.5 }, { isPositive: true, type: ' \\cdot ', name: '生命值', value: 1.35 }, { isPositive: false, type: ' \\cdot ', name: '骨头增益', value: 0 }, { isPositive: false, type: ' \\cdot ', name: '怪物零件增益', value: 0 }]$",
     "激活的卡片": "$[{ type: 'damageMagic', value: 38, int: 0.75 }]$",
@@ -1085,7 +1028,6 @@
   {
     "名称": "leechingStaff",
     "findZone": "163",
-    "found": "",
     "price": "${(10)}^{lvl - 1}  \\cdot  320M$",
     "stats": "$[{ isPositive: true, type: '+', name: '攻击', value: lvl  \\cdot  4 + 116 }, { isPositive: true, type: '+', name: '恢复', value: 0.03 }]$",
     "激活的卡片": "$[{ type: 'maxdamageBio', value: 0.125 }, { type: 'heal', value: 0.125 }]$",
@@ -1104,7 +1046,6 @@
   {
     "名称": "shatteredGem",
     "findZone": "170",
-    "found": "",
     "price": "${(1000)}^{lvl - 1}  \\cdot  550M$",
     "stats": "$[{ isPositive: true, type: '+', name: '传家宝几率', value: lvl  \\cdot  0.001 + getApproaching(0.001, 0.05, stacks) + 0.004 }]$",
     "激活的卡片": "$[{ type: 'addStack', value: null }]$",
@@ -1123,7 +1064,6 @@
   {
     "名称": "hourglass",
     "findZone": "177",
-    "found": "",
     "price": "${(100)}^{lvl - 1}  \\cdot  975M$",
     "stats": "$[{ isPositive: true, type: '+', name: '急速', value: 30 }]$",
     "激活的卡片": "$[{ type: 'buff', value: 45, effect: [{ type: '+', name: '急速', value: 50 }, { type: '+', name: '法术之刃', value: lvl  \\cdot  0.05 + 1.45 }] }]$",
@@ -1142,7 +1082,6 @@
   {
     "名称": "glue",
     "findZone": "184",
-    "found": "",
     "price": "${(100)}^{lvl - 1}  \\cdot  1.75B$",
     "stats": "$[{ isPositive: true, type: ' \\cdot ', name: '攻击', value: 1.35 }, { isPositive: false, type: '+', name: '急速', value: -30 }]$",
     "激活的卡片": "$[{ type: 'maxdamageBio', value: 0.3, int: 0.0025 }, { type: 'damageMagic', value: lvl  \\cdot  0.5 + 7, int: 0.1 }]$",
@@ -1161,7 +1100,6 @@
   {
     "名称": "firework",
     "findZone": "191",
-    "found": "",
     "price": "${(10)}^{lvl - 1}  \\cdot  3B$",
     "stats": "$[{ isPositive: true, type: '+', name: '攻击', value: lvl  \\cdot  2 + 68 }, { isPositive: true, type: '+', name: '暴击率', value: 0.15 }, { isPositive: true, type: '+', name: '中毒', value: 0.01 }]$",
     "激活的卡片": "$[{ type: 'damageBio', value: 18, int: 0.35 }, { type: 'poison', value: 2.75, int: 0.13 }, { type: 'buff', value: 60, effect: [{ type: '+', name: '暴击伤害', value: 2.75 }] }]$",
@@ -1180,7 +1118,6 @@
   {
     "名称": "bowTie",
     "findZone": "198",
-    "found": "",
     "price": "${(10)}^{lvl - 1}  \\cdot  5B$",
     "stats": "$[{ isPositive: true, type: '+', name: '生命值', value: lvl  \\cdot  550 + 9050 }, { isPositive: true, type: '+', name: '分裂盾', value: lvl + 29 }, { isPositive: false, type: ' \\cdot ', name: '恢复', value: 0 }]$",
     "激活的卡片": "$[{ type: 'heal', value: 0.09, int: 0.0035 }, { type: 'divisionShield', value: 4 }]$",
@@ -1199,7 +1136,6 @@
   {
     "名称": "forbiddenStopwatch",
     "findZone": "205",
-    "found": "",
     "price": "${(100)}^{lvl - 1}  \\cdot  8B$",
     "stats": "$[{ isPositive: true, type: '+', name: '急速', value: 70 }, { isPositive: false, type: ' \\cdot ', name: '腐败', value: 1.15 }]$",
     "激活的卡片": "$[{ type: 'stun', value: lvl + 34 }]$",
@@ -1218,7 +1154,6 @@
   {
     "名称": "mysticalAccelerator",
     "findZone": "212",
-    "found": "",
     "price": "${(1000)}^{lvl - 1}  \\cdot  12.5B$",
     "stats": "$[{ isPositive: true, type: ' \\cdot ', name: '神秘碎片几率', value: lvl  \\cdot  0.05 + getDiminishing(stacks)  \\cdot  0.05 + 1.05 }]$",
     "激活的卡片": "$[{ type: 'addStack', value: null }]$",
@@ -1237,7 +1172,6 @@
   {
     "名称": "blazingStaff",
     "findZone": "219",
-    "found": "",
     "price": "${(1000)}^{lvl - 1}  \\cdot  18B$",
     "stats": "$[{ isPositive: true, type: ' \\cdot ', name: '攻击', value: 2.5 }, { isPositive: false, type: ' \\cdot ', name: '生命值', value: 0.5 }]$",
     "激活的卡片": "$[{ type: 'damageMagic', value: lvl  \\cdot  3 + 25, str: 0.6 }, { type: 'buff', value: 12, effect: [{ type: ' \\cdot ', name: '攻击', value: 1.4 }] }]$",
@@ -1256,7 +1190,6 @@
   {
     "名称": "stoneplate",
     "findZone": "222",
-    "found": "",
     "price": "${(10)}^{lvl - 1}  \\cdot  20B$",
     "stats": "$[{ isPositive: true, type: '+', name: '生命值', value: lvl  \\cdot  1200 + 2.28e4 }, { isPositive: true, type: ' \\cdot ', name: '生命值', value: 2 }, { isPositive: false, type: ' \\cdot ', name: '治疗', value: 0.25 }]$",
     "激活的卡片": "$[{ type: 'divisionShield', value: 20 }, { type: 'stun', value: 20 }]$",
@@ -1275,7 +1208,6 @@
   {
     "名称": "shield",
     "findZone": "226",
-    "found": "",
     "price": "${(1000)}^{lvl - 1}  \\cdot  25B$",
     "stats": "$[{ isPositive: true, type: '+', name: '防御', value: 0.004 }]$",
     "激活的卡片": "$[{ type: 'buff', value: 8, effect: [{ type: ' \\cdot ', name: '受到的物理伤害', value: 0.25 }, { type: ' \\cdot ', name: '受到的魔法伤害', value: 0.25 }, { type: ' \\cdot ', name: '受到的生物伤害', value: 0.25 }] }]$",
@@ -1294,7 +1226,6 @@
   {
     "名称": "armor",
     "findZone": "233",
-    "found": "",
     "price": "${(10)}^{lvl - 1}  \\cdot  35B$",
     "stats": "$[{ isPositive: true, type: '+', name: '生命值', value: lvl  \\cdot  500 + 12K }, { isPositive: true, type: '+', name: '防御', value: 0.0025 }]$",
     "激活的卡片": "$[{ type: 'divisionShield', value: 12 }]$",
@@ -1313,7 +1244,6 @@
   {
     "名称": "natureStone",
     "findZone": "240",
-    "found": "",
     "price": "${(1000)}^{lvl - 1}  \\cdot  50B$",
     "stats": "$[{ isPositive: true, type: '+', name: '恢复', value: 0.01 }, { isPositive: true, type: '+', name: '治疗', value: 0.3 }]$",
     "激活的卡片": "$[{ type: 'maxdamageBio', value: 0.15, int: 0.0012 }, { type: 'heal', value: lvl  \\cdot  0.04 + 0.3, int: 0.025 }]$",
@@ -1332,7 +1262,6 @@
   {
     "名称": "evergrowingVine",
     "findZone": "247",
-    "found": "",
     "price": "${(1M)}^{lvl - 1}  \\cdot  75B$",
     "stats": "$[{ isPositive: true, type: ' \\cdot ', name: '生命值', value: 1.5 }, { isPositive: true, type: '+', name: '恢复', value: 0.2 }, { isPositive: false, type: ' \\cdot ', name: '防御', value: 0 }, { isPositive: false, type: ' \\cdot ', name: '分裂盾', value: 0 }, { isPositive: true, type: 'tag', name: '每秒应用 {0} 恢复', value: [0.1] }]$",
     "激活的卡片": "$[{ type: 'buff', value: lvl  \\cdot  3 + 21, effect: [{ type: '+', name: '治疗', value: 0.25 }] }]$",
@@ -1351,7 +1280,6 @@
   {
     "名称": "能量饮料",
     "findZone": "254",
-    "found": "",
     "price": "${(1M)}^{lvl - 1}  \\cdot  140B$",
     "stats": "$[{ isPositive: true, type: '+', name: '急速', value: 60 }, { isPositive: false, type: ' \\cdot ', name: '暴击伤害', value: 0.5 }]$",
     "激活的卡片": "$[{ type: 'buff', value: lvl + 7, effect: [{ type: '+', name: '暴击率', value: 0.35 }, { type: '+', name: '暴击伤害', value: 0.8 }] }]$",
@@ -1370,7 +1298,6 @@
   {
     "名称": "dragonheart",
     "findZone": "261",
-    "found": "",
     "price": "${(10)}^{lvl - 1}  \\cdot  225B$",
     "stats": "$[{ isPositive: true, type: '+', name: '恢复', value: lvl  \\cdot  0.001 + 0.039 }, { isPositive: true, type: '+', name: '防御', value: 0.002 }]$",
     "激活的卡片": "$[{ type: 'buff', value: 14, effect: [{ type: '+', name: '防御', value: 0.05 }] }]$",
@@ -1389,7 +1316,6 @@
   {
     "名称": "prism",
     "findZone": "268",
-    "found": "",
     "price": "${(1000)}^{lvl - 1}  \\cdot  400B$",
     "stats": "$[{ isPositive: true, type: '+', name: '神秘碎片容量', value: lvl  \\cdot  2 + 24 }]$",
     "激活的卡片": "$[{ type: 'maxdamageBio', value: 0.3, str: 0.002 }, { type: 'damagePhysic', value: 15, str: 0.32 }, { type: 'poison', value: 1.25, int: 0.06 }]$",
@@ -1408,7 +1334,6 @@
   {
     "名称": "deathsword",
     "findZone": "275",
-    "found": "",
     "price": "${(1000)}^{lvl - 1}  \\cdot  700B$",
     "stats": "$[{ isPositive: true, type: '+', name: '处决', value: 0.06 }]$",
     "激活的卡片": "$[{ type: 'buff', value: 5, effect: [{ type: '+', name: '切割', value: 0.15 }] }]$",
@@ -1427,7 +1352,6 @@
   {
     "名称": "needle",
     "findZone": "282",
-    "found": "",
     "price": "${(1000)}^{lvl - 1}  \\cdot  1.2T$",
     "stats": "$[{ isPositive: true, type: '+', name: '处决', value: 0.04 }, { isPositive: true, type: '+', name: '切割', value: 0.01 }]$",
     "激活的卡片": "$[{ type: 'maxdamageBio', value: 0.45, str: 0.003 }]$",
@@ -1446,7 +1370,6 @@
   {
     "名称": "矿井",
     "findZone": "289",
-    "found": "",
     "price": "${(100)}^{lvl - 1}  \\cdot  2T$",
     "stats": "$[{ isPositive: false, type: ' \\cdot ', name: '攻击', value: 1 / 1.25 }, { isPositive: true, type: '+', name: '暴击率', value: 0.2 }, { isPositive: true, type: '+', name: '急速', value: 20 }, { isPositive: true, type: 'tag', name: '伤害性活动可以在 {0} 效率下暴击', value: [0.4] }]$",
     "激活的卡片": "$[{ type: 'damagePhysic', value: lvl  \\cdot  0.25 + 4.25, str: 0.13, canCrit: 1 }]$",
@@ -1465,7 +1388,6 @@
   {
     "名称": "maskOfJoy",
     "findZone": "296",
-    "found": "",
     "price": "${(1000)}^{lvl - 1}  \\cdot  3.3T$",
     "stats": "$[{ isPositive: true, type: '+', name: '暴击率', value: 0.3 }, { isPositive: true, type: '+', name: '治疗', value: 0.1 }, { isPositive: true, type: 'tag', name: '治疗活动可以以 {0} 的效率暴击', value: [0.25] }]$",
     "激活的卡片": "$[{ type: 'heal', value: 0.1, int: 0.005, canCrit: 0.6 }]$",
@@ -1484,7 +1406,6 @@
   {
     "名称": "doubleEdgedSword",
     "findZone": "307",
-    "found": "",
     "price": "${(10)}^{lvl - 1}  \\cdot  10T$",
     "stats": "$[{ isPositive: true, type: '+', name: '法术之刃', value: lvl  \\cdot  0.05 + 0.7 }, { isPositive: true, type: 'tag', name: '战斗活动触发法术之刃 {0} 次', value: [1] }]$",
     "激活的卡片": "$[{ type: 'damageMagic', value: 4.4, int: 0.15 }]$",
@@ -1503,7 +1424,6 @@
   {
     "名称": "critCore",
     "findZone": "318",
-    "found": "",
     "price": "${(10)}^{lvl - 1}  \\cdot  75T$",
     "stats": "$[{ isPositive: false, type: ' \\cdot ', name: '暴击率', value: 0.5 }, { isPositive: true, type: '+', name: '暴击伤害', value: lvl  \\cdot  0.05 + 0.45 }, { isPositive: true, type: 'tag', name: '获得 +{0} \\cdot  暴击几率，当你的常规攻击不产生暴击时。这个效果可以叠加，但是当你暴击时重置', value: [0.2] }]$",
     "激活的卡片": "$[{ type: 'buff', value: 8, effect: [{ type: 'bonus', name: '暴击率', value: 1 }] }]$",
@@ -1522,7 +1442,6 @@
   {
     "名称": "heavyGauntlet",
     "findZone": "329",
-    "found": "",
     "price": "${(10)}^{lvl - 1}  \\cdot  500T$",
     "stats": "$[{ isPositive: true, type: '+', name: '先发制人', value: lvl  \\cdot  0.2 + 3.8 }, { isPositive: true, type: 'tag', name: '第一击也会眩晕 {0}', value: [2] }]$",
     "激活的卡片": "$[{ type: 'damageMagic', value: 17.5, int: 0.7 }, { type: 'stun', value: 18 }]$",
@@ -1541,7 +1460,6 @@
   {
     "名称": "dumbbell",
     "findZone": "340",
-    "found": "",
     "price": "${(1000)}^{lvl - 1}  \\cdot  3.2Qa$",
     "stats": "$[{ isPositive: true, type: '+', name: '力量', value: 4 }]$",
     "激活的卡片": "$[{ type: 'buff', value: 60, effect: [{ type: '+', name: '力量', value: 10 }] }]$",
@@ -1560,7 +1478,6 @@
   {
     "名称": "essenceExtractor",
     "findZone": "351",
-    "found": "",
     "price": "",
     "stats": "$[{ isPositive: true, type: 'text', name: 'hordeLootElementalEssence', value: true }, { isPositive: false, type: ' \\cdot ', name: '传家宝几率', value: 0 }, { isPositive: false, type: ' \\cdot ', name: '腐败', value: 1.15 }]$",
     "激活的卡片": "",
@@ -1579,7 +1496,6 @@
   {
     "名称": "spellbook",
     "findZone": "362",
-    "found": "",
     "price": "${(10)}^{lvl - 1}  \\cdot  160Qa$",
     "stats": "$[{ isPositive: true, type: '+', name: '法术之刃', value: lvl  \\cdot  0.05 + 0.45 }, { isPositive: true, type: '+', name: '智力', value: 4 }]$",
     "激活的卡片": "$[{ type: 'damageMagic', value: 3.5, int: 0.25 }, { type: 'buff', value: 2, effect: [{ type: '+', name: '法术之刃', value: lvl  \\cdot  0.2 + 1.8 }] }]$",
@@ -1598,7 +1514,6 @@
   {
     "名称": "forbiddenScissors",
     "findZone": "373",
-    "found": "",
     "price": "${(10)}^{lvl - 1}  \\cdot  1.1Qi$",
     "stats": "$[{ isPositive: true, type: ' \\cdot ', name: '腐烂的肉体增益', value: 1.5 }, { isPositive: false, type: ' \\cdot ', name: '腐败', value: 1.15 }]$",
     "激活的卡片": "$[{ type: '怪物零件', value: 245 + lvl  \\cdot  5 }]$",
@@ -1617,7 +1532,6 @@
   {
     "名称": "basicSpear",
     "findZone": "384",
-    "found": "",
     "price": "${(10)}^{lvl - 1}  \\cdot  7.75Qi$",
     "stats": "$[{ isPositive: true, type: '+', name: '攻击', value: lvl  \\cdot  3 + 97 }, { isPositive: true, type: '+', name: '生命值', value: lvl  \\cdot  600 + 1.94e4 }]$",
     "激活的卡片": "$[{ type: 'damagePhysic', value: 6.8, str: 0.55 }, { type: 'damageMagic', value: 0.5, int: 0.65 }, { type: 'heal', value: 0.08, int: 0.004 }]$",
@@ -1636,7 +1550,6 @@
   {
     "名称": "cursedEye",
     "findZone": "395",
-    "found": "",
     "price": "${(10)}^{lvl - 1}  \\cdot  55Qi$",
     "stats": "$[{ isPositive: true, type: '+', name: '稀有战利品时间', value: -40 }, { isPositive: false, type: ' \\cdot ', name: '腐败', value: 1.15 }]$",
     "激活的卡片": "$[{ type: 'maxdamageBio', value: 0.1, int: 0.001 }, { type: 'damageBio', value: 2 + lvl  \\cdot  0.25 }]$",
@@ -1655,7 +1568,6 @@
   {
     "名称": "blessedSword",
     "findZone": "350",
-    "found": "",
     "price": "${(10)}^{lvl - 1}  \\cdot  25Qa$",
     "stats": "$[{ isPositive: true, type: '+', name: '攻击', value: lvl  \\cdot  5 + 95 }, { isPositive: true, type: 'bonus', name: '腐败', value: -0.2 }]$",
     "激活的卡片": "$[{ type: 'damagePhysic', value: 20, str: 1.45 }, { type: 'buff', value: 120, effect: [{ type: ' \\cdot ', name: '攻击', value: 1.25 }] }]$",
@@ -1674,7 +1586,6 @@
   {
     "名称": "blessedArmor",
     "findZone": "370",
-    "found": "",
     "price": "${(10)}^{lvl - 1}  \\cdot  1Qi$",
     "stats": "$[{ isPositive: true, type: '+', name: '生命值', value: lvl  \\cdot  1000 + 1.9e4 }, { isPositive: true, type: 'bonus', name: '腐败', value: -0.2 }]$",
     "激活的卡片": "$[{ type: 'heal', value: 0.15, int: 0.008 }, { type: 'buff', value: 40, effect: [{ type: ' \\cdot ', name: '受到的物理伤害', value: 0.8 }, { type: ' \\cdot ', name: '受到的魔法伤害', value: 0.8 }, { type: ' \\cdot ', name: '受到的生物伤害', value: 0.8 }] }]$",
@@ -1693,7 +1604,6 @@
   {
     "名称": "blessedBow",
     "findZone": "390",
-    "found": "",
     "price": "${(10)}^{lvl - 1}  \\cdot  20Qi$",
     "stats": "$[{ isPositive: true, type: '+', name: '先发制人', value: lvl  \\cdot  0.15 + 5.85 }, { isPositive: true, type: 'bonus', name: '腐败', value: -0.2 }]$",
     "激活的卡片": "$[{ type: 'damageMagic', value: 5.25, int: 0.1 }, { type: 'heal', value: 0.02, int: 0.001 }]$",
@@ -1712,7 +1622,6 @@
   {
     "名称": "blessedFlame",
     "findZone": "410",
-    "found": "",
     "price": "${(10)}^{lvl - 1}  \\cdot  400Qi$",
     "stats": "$[{ isPositive: true, type: '+', name: '恢复', value: 0.06 }, { isPositive: true, type: 'bonus', name: '腐败', value: -0.2 }]$",
     "激活的卡片": "$[{ type: 'heal', value: lvl  \\cdot  0.04, int: 0.01 }, { type: 'buff', value: 200, effect: [{ type: '+', name: '恢复', value: 0.25 }] }]$",
@@ -1731,7 +1640,6 @@
   {
     "名称": "blessedWater",
     "findZone": "430",
-    "found": "",
     "price": "${(10)}^{lvl - 1}  \\cdot  8Sx$",
     "stats": "$[{ isPositive: true, type: '+', name: '中毒', value: 0.025 }, { isPositive: true, type: 'bonus', name: '腐败', value: -0.2 }]$",
     "激活的卡片": "$[{ type: 'poison', value: lvl  \\cdot  0.025 + 0.475, int: 0.03 }]$",
@@ -1750,7 +1658,6 @@
   {
     "名称": "blessedShield",
     "findZone": "450",
-    "found": "",
     "price": "${(100)}^{lvl - 1}  \\cdot  150Sx$",
     "stats": "$[{ isPositive: true, type: '+', name: '分裂盾', value: lvl + 9 }, { isPositive: true, type: 'bonus', name: '腐败', value: -0.2 }]$",
     "激活的卡片": "$[{ type: 'divisionShield', value: lvl + 9 }, { type: 'stun', value: 4 }]$",
@@ -1769,7 +1676,6 @@
   {
     "名称": "pawn",
     "findZone": "100",
-    "found": "",
     "price": "${(10)}^{lvl - 1}  \\cdot  1M$",
     "stats": "$[{ isPositive: true, type: '+', name: '攻击', value: lvl  \\cdot  6 + 34 }, { isPositive: true, type: '+', name: '先发制人', value: 1.25 }]$",
     "激活的卡片": "$[{ type: 'damagePhysic', value: 2.7, str: 0.08 }]$",
@@ -1788,7 +1694,6 @@
   {
     "名称": "knight",
     "findZone": "150",
-    "found": "",
     "price": "${(10)}^{lvl - 1}  \\cdot  4M$",
     "stats": "$[{ isPositive: true, type: '+', name: '法术之刃', value: lvl  \\cdot  0.1 + 0.4 }, { isPositive: true, type: '+', name: '分裂盾', value: 15 }]$",
     "激活的卡片": "$[{ type: 'damageMagic', value: 4.15, int: 0.1 }, { type: 'stun', value: 2 }]$",
@@ -1807,7 +1712,6 @@
   {
     "名称": "bishop",
     "findZone": "200",
-    "found": "",
     "price": "${(10)}^{lvl - 1}  \\cdot  16M$",
     "stats": "$[{ isPositive: true, type: '+', name: '生命值', value: lvl  \\cdot  700 + 7000 }, { isPositive: true, type: '+', name: '中毒', value: 0.01 }, { isPositive: true, type: '+', name: '切割', value: 0.01 }]$",
     "激活的卡片": "$[{ type: 'maxdamageBio', value: 0.15, str: 0.0012 }, { type: 'poison', value: 0.2, int: 0.01 }]$",
@@ -1826,7 +1730,6 @@
   {
     "名称": "rook",
     "findZone": "250",
-    "found": "",
     "price": "${(10)}^{lvl - 1}  \\cdot  64M$",
     "stats": "$[{ isPositive: true, type: '+', name: '暴击率', value: 0.05 }, { isPositive: true, type: '+', name: '暴击伤害', value: lvl  \\cdot  0.01 + 0.29 }, { isPositive: true, type: 'tag', name: '暴击有5%的几率击晕 {0}', value: [2] }]$",
     "激活的卡片": "$[{ type: 'stun', value: 10, canCrit: 0.2 }]$",
@@ -1845,7 +1748,6 @@
   {
     "名称": "queen",
     "findZone": "300",
-    "found": "",
     "price": "${(10)}^{lvl - 1}  \\cdot  256M$",
     "stats": "${ let stats = [{ isPositive: true, type: '+', name: '攻击', value: lvl  \\cdot  2 + getDiminishing(\\text{向下取整}((stacks + 3) / 4))  \\cdot  2 + 2 }, { isPositive: true, type: '+', name: '生命值', value: lvl  \\cdot  200 + getDiminishing(\\text{向下取整}((stacks + 2) / 4))  \\cdot  200 + 200 }]; if (stacks >= 3) { stats.push({ isPositive: true, type: '+', name: '恢复', value: getDiminishing(\\text{向下取整}((stacks + 9) / 12))  \\cdot  0.0017 }); } if (stacks >= 4) { stats.push({ isPositive: true, type: '+', name: '暴击率', value: getDiminishing(\\text{向下取整}((stacks + 8) / 12))  \\cdot  0.02 }); } if (stacks >= 7) { stats.push({ isPositive: true, type: '+', name: '先发制人', value: getDiminishing(\\text{向下取整}((stacks + 5) / 12))  \\cdot  0.23 }); } if (stacks >= 8) { stats.push({ isPositive: true, type: '+', name: '中毒', value: getDiminishing(\\text{向下取整}((stacks + 4) / 12))  \\cdot  0.00013 }); } if (stacks >= 11) { stats.push({ isPositive: true, type: ' \\cdot ', name: '骨头增益', value: getDiminishing(\\text{向下取整}((stacks + 1) / 12))  \\cdot  0.014 + 1 }); } if (stacks >= 12) { stats.push({ isPositive: true, type: '+', name: '防御', value: getApproaching(0.001, 0.005, \\text{向下取整}((stacks + 48) / 60)) }); } if (stacks >= 24) { stats.push({ isPositive: true, type: '+', name: '暴击伤害', value: getApproaching(0.18, 0.9, \\text{向下取整}((stacks + 36) / 60)) }); } if (stacks >= 36) { stats.push({ isPositive: true, type: '+', name: '法术之刃', value: getApproaching(0.22, 1.1, \\text{向下取整}((stacks + 24) / 60)) }); } if (stacks >= 48) { stats.push({ isPositive: true, type: '+', name: '切割', value: getApproaching(0.0025, 0.0125, \\text{向下取整}((stacks + 12) / 60)) }); } if (stacks >= 60) { stats.push({ isPositive: true, type: ' \\cdot ', name: '怪物零件增益', value: getApproaching(0.06, 0.3, \\text{向下取整}(stacks / 60)) + 1 }); } return stats; }$",
     "激活的卡片": "$[{ type: 'addStack', value: null }]$",
@@ -1864,7 +1766,6 @@
   {
     "名称": "king",
     "findZone": "350",
-    "found": "",
     "price": "${(1000)}^{getSequence(1, lvl - 1})  \\cdot  1.024B$",
     "stats": "$[{ isPositive: true, type: '+', name: '分裂盾', value: lvl }, { isPositive: true, type: '+', name: '复活', value: 1 }, { isPositive: true, type: 'tag', name: '恢复 {0} 你的分裂盾在复活的时候', value: [0.5] }]$",
     "激活的卡片": "$[{ type: 'heal', value: 1 }, { type: 'antidote', value: 1 }, { type: 'revive', value: 1 }, { type: 'stun', value: lvl + 24 }]$",

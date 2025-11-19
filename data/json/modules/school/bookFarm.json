@@ -1,7 +1,6 @@
 [
   {
     "名称": "vegetableGain",
-    "subfeature": "0",
     "scalesWithGL": "true",
     "minGL": "10",
     "effect": "蔬菜增益*｛${(1.005)}^{lvl}$｝",
@@ -9,7 +8,6 @@
   },
   {
     "名称": "berryGain",
-    "subfeature": "0",
     "scalesWithGL": "true",
     "minGL": "10",
     "effect": "浆果增益*｛${(1.005)}^{lvl}$｝",
@@ -17,7 +15,6 @@
   },
   {
     "名称": "grainGain",
-    "subfeature": "0",
     "scalesWithGL": "true",
     "minGL": "10",
     "effect": "粮食增益*｛${(1.005)}^{lvl}$｝",
@@ -25,7 +22,6 @@
   },
   {
     "名称": "flowerGain",
-    "subfeature": "0",
     "scalesWithGL": "true",
     "minGL": "10",
     "effect": "花肥增益*｛${(1.005)}^{lvl}$｝",
@@ -33,7 +29,6 @@
   },
   {
     "名称": "grassCap",
-    "subfeature": "0",
     "scalesWithGL": "true",
     "minGL": "30",
     "effect": "草容量+｛$lvl  \\cdot  6$｝",
@@ -41,7 +36,6 @@
   },
   {
     "名称": "seedHullCap",
-    "subfeature": "0",
     "scalesWithGL": "true",
     "minGL": "60",
     "effect": "种子壳容量+｛$lvl  \\cdot  6$｝",
@@ -49,7 +43,6 @@
   },
   {
     "名称": "bugCap",
-    "subfeature": "0",
     "scalesWithGL": "true",
     "minGL": "80",
     "effect": "虫子容量+｛$lvl  \\cdot  3$｝",
@@ -57,7 +50,6 @@
   },
   {
     "名称": "petalCap",
-    "subfeature": "0",
     "scalesWithGL": "true",
     "minGL": "100",
     "effect": "花瓣容量+｛$lvl  \\cdot  2$｝",
@@ -65,7 +57,6 @@
   },
   {
     "名称": "butterflyCap",
-    "subfeature": "0",
     "scalesWithGL": "true",
     "minGL": "140",
     "effect": "蝴蝶容量+｛$\\text{向上取整}(lvl / 2)$｝",
@@ -73,7 +64,6 @@
   },
   {
     "名称": "ladybugCap",
-    "subfeature": "0",
     "scalesWithGL": "true",
     "minGL": "180",
     "effect": "瓢虫容量+｛$lvl  \\cdot  3$｝",
@@ -81,7 +71,6 @@
   },
   {
     "名称": "spiderCap",
-    "subfeature": "0",
     "scalesWithGL": "true",
     "minGL": "220",
     "effect": "蜘蛛容量+｛$\\text{向上取整}(lvl / 5)$｝",
@@ -89,7 +78,6 @@
   },
   {
     "名称": "beeCap",
-    "subfeature": "0",
     "scalesWithGL": "true",
     "minGL": "260",
     "effect": "蜜蜂容量+｛$lvl  \\cdot  10$｝",
@@ -97,7 +85,6 @@
   },
   {
     "名称": "smallSeedCap",
-    "subfeature": "0",
     "scalesWithGL": "true",
     "minGL": "320",
     "effect": "小种子容量+｛$lvl  \\cdot  8$｝",

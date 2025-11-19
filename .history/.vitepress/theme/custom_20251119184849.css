@@ -1,0 +1,197 @@
+/* docs/.vitepress/theme/custom.css (全新现代风格) */
+
+/* =================================================================
+   1. 全局变量与基础样式 (Theme Foundation)
+   ================================================================= */
+:root {
+   /* a) 核心颜色 (来自参考代码) */
+   --vp-c-brand: #6366f1;
+   /* 主题色 */
+   --vp-c-brand-light: #8183f3;
+   --vp-c-brand-dark: #4e4fe1;
+   --vp-c-brand-soft: #e0e7ff;
+   /* 激活/悬浮背景色 */
+
+   /* b) 文本颜色 */
+   --vp-c-text-1: #1f2937;
+   /* 主要文本 */
+   --vp-c-text-2: #6b7280;
+   /* 次要/灰色文本 */
+   --vp-c-text-3: #9ca3af;
+   /* 更浅的文本 */
+
+   /* c) 背景颜色 */
+   --vp-c-bg: #f9fafb;
+   /* 页面主背景 */
+   --vp-c-bg-alt: #ffffff;
+   /* 内容区背景 (白色) */
+   --vp-c-bg-soft: #f3f4f6;
+   /* 柔和背景 (用于悬浮、输入框等) */
+   --vp-c-bg-mute: #f9fafb;
+
+   /* d) 边框与阴影 */
+   --vp-c-divider: #e5e7eb;
+   /* 分割线 */
+   --vp-c-border: #d1d5db;
+   /* 边框 */
+   --vp-shadow-1: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+   /* 柔和阴影 */
+   --vp-shadow-2: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+
+   /* e) 布局尺寸 */
+   --vp-sidebar-width: 260px;
+   --vp-aside-width: 240px;
+   --vp-layout-max-width: 1440px;
+   /* 限制整个布局的最大宽度 */
+
+   /* f) 字体与圆角 */
+   --vp-font-family-base: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+   --vp-border-radius-base: 6px;
+   --vp-border-radius-large: 8px;
+}
+
+/* 暗黑模式下的变量 (需要你花时间进行适配) */
+:root.dark {
+   /* ... 在这里定义一套暗黑模式的颜色 ... */
+}
+
+/* 主内容区的背景应该是白色，与其他区域区分 */
+.VPContent {
+   background-color: var(--vp-c-bg-alt);
+}
+
+
+/* =================================================================
+   2. 左侧边栏 (VPSidebar)
+   ================================================================= */
+.VPSidebar {
+   background-color: var(--vp-c-bg);
+   /* 与页面主背景色相同 */
+   padding: 1.5rem 1rem;
+   border-right: 1px solid var(--vp-c-divider);
+}
+
+.VPSidebar .title {
+   /* 侧边栏顶部的Wiki标题 */
+   font-weight: 700;
+   font-size: 1.2rem;
+   margin-bottom: 1.5rem;
+   padding-left: 0.75rem;
+}
+
+.VPSidebar .group .text {
+   /* 分组标题 */
+   font-size: 0.85rem;
+   font-weight: 600;
+   color: var(--vp-c-text-1);
+   padding: 0.5rem 0.75rem;
+}
+
+.VPSidebar .group .link {
+   /* 链接项 */
+   padding: 0.4rem 0.75rem;
+   margin: 0.2rem 0;
+   border-radius: var(--vp-border-radius-base);
+   color: var(--vp-c-text-2);
+   font-size: 0.95rem;
+   transition: all 0.2s;
+   border-left: none;
+   /* 移除默认的边框 */
+}
+
+.VPSidebar .group .link:hover {
+   background-color: #f3f4f6;
+   /* 使用一个具体的颜色值，避免变量循环 */
+   color: var(--vp-c-text-1);
+}
+
+.VPSidebar .group .item.is-active .link {
+   background-color: var(--vp-c-brand-soft);
+   color: var(--vp-c-brand);
+   font-weight: 500;
+}
+
+
+/* =================================================================
+   3. 右侧大纲 (VPDocOutline)
+   ================================================================= */
+.VPDocAside {
+   padding: 2rem 1.5rem;
+}
+
+.VPDocOutline .outline-title {
+   font-size: 0.8rem;
+   font-weight: 700;
+   text-transform: uppercase;
+   color: var(--vp-c-text-1);
+   margin-bottom: 1rem;
+   letter-spacing: 0.05em;
+}
+
+.VPDocOutline .root {
+   border-left: 2px solid var(--vp-c-divider);
+}
+
+.VPDocOutline .outline-link {
+   display: block;
+   padding-left: 1rem;
+   color: var(--vp-c-text-2);
+   font-size: 0.9rem;
+   position: relative;
+   left: -2px;
+   /* 让边框对齐 */
+   margin: 0.6rem 0;
+   transition: color 0.2s;
+   border-left: 2px solid transparent;
+}
+
+.VPDocOutline .outline-link:hover {
+   color: var(--vp-c-text-1);
+}
+
+.VPDocOutline .outline-link.active {
+   color: var(--vp-c-brand);
+   border-left-color: var(--vp-c-brand);
+   font-weight: 500;
+}
+
+/* 子目录缩进 */
+.VPDocOutline .outline-child {
+   margin-top: 0.5rem;
+   margin-left: 0.5rem;
+}
+
+
+/* =================================================================
+   4. 内容区与组件样式
+   ================================================================= */
+/* 页面主标题 */
+.VPContent h1 {
+   font-size: 2.25rem;
+   margin-bottom: 2.5rem;
+   font-weight: 800;
+   letter-spacing: -0.025em;
+}
+
+/* 更新日志卡片 */
+.changelog-section {
+   border: 1px solid var(--vp-c-divider);
+   background-color: var(--vp-c-bg-alt);
+   box-shadow: var(--vp-shadow-1);
+}
+
+/* 表格和计算器卡片 */
+.dynamic-table-wrapper,
+.analysis-suite-card {
+   background-color: var(--vp-c-bg-alt);
+   box-shadow: var(--vp-shadow-2);
+}
+
+/* =================================================================
+   5. 特殊页面布局 (Full Width)
+   ================================================================= */
+@media (min-width: 960px) {
+   .VPDoc.has-sidebar:not(.has-aside) .VPContent {
+      padding-right: 24px;
+   }
+}

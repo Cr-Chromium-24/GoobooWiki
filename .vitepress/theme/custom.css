@@ -42,18 +42,11 @@
    /* #region */
    /* a) 侧边栏容器整体样式 */
    .VPSidebar {
-      /*
-   * 我们把背景设为半透明，这样背景图才能透过来
-   */
       -webkit-backdrop-filter: saturate(120%) blur(8px);
       backdrop-filter: saturate(120%) blur(8px);
       background-color: var(--vp-c-bg-soft) !important;
       /* var(--vp-c-bg-soft) 本身就是半透明的 */
-
-      /* 在桌面端，给一个细微的边框增加质感 */
       border-right: 1px solid var(--vp-c-divider);
-
-      /* 增加内边距，让内容不贴边 */
       padding: 1rem;
    }
 
