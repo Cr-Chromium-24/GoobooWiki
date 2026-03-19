@@ -27,7 +27,7 @@
 import { ref, onMounted } from 'vue';
 
 // --- 配置 ---
-const GITHUB_REPO = 'starysnow/GoobooWiki'; // 替换为你的 GitHub 用户名/仓库名
+const GITHUB_REPO = 'starysnow/GoobooWiki';
 const COMMITS_TO_SHOW = 5; // 显示最近 5 条提交
 // -----------
 
