@@ -4,14 +4,14 @@ v1.6.3 直接扩展 [starysnow 的 VitePress 工程](https://github.com/starysno
 
 ## 在本机查看
 
-需要 Python 3.8+、Git、Node.js 20+、npm。命令在包含本文件的目录运行。默认生成目录不能预先存在，防止覆盖已有资料。首次构建需能访问 GitHub 与 npm；含传统数据表的全站构建建议至少 6 GB 可用内存，Node 堆上限默认 4500 MB，可用 WIKI_BUILD_HEAP_MB 调整。
+需要 Python 3.8+、Git、Node.js 20+、npm。命令在包含本文件的目录运行。默认生成目录不能预先存在，防止覆盖已有资料。首次构建需能访问 GitHub 与 npm。100 个原始数据路由的公式由随包的原版 MathJax 在浏览时排版，避免一次构建展开所有表格的 SVG；其它文章仍由原插件预排。
 
 ```sh
 bash build-wiki.sh --with-archives --site http://localhost:8000/wiki/ --output preview/wiki
 python3 -m http.server --directory preview 8000
 ```
 
-打开 <http://localhost:8000/wiki/>。导航栏的「wiki版本」同时列出三版，站内「切换 Wiki 版本」（`pages/versions/`）列出上游源码和完整历史版本 ZIP。两个档案站分别编译自固定历史提交，而非把最新数据套上不同版本号。旧站只改了部署所需的路径、跨版本入口等配置，不补写或回改当年的条目；当年原本没填写的内容也不会伪装成已有。版本之间切换会到相应首页。
+打开 <http://localhost:8000/wiki/>。导航栏的「wiki版本」同时列出三版，站内「切换 Wiki 版本」（`pages/versions/`）列出上游源码和完整历史版本 ZIP。两个档案站分别编译自固定历史提交，而非把最新数据套上不同版本号。旧站只调整部署路径、跨版本入口和原始数据表的公式排版时机，不补写或回改当年的条目；当年原本没填写的内容也不会伪装成已有。版本之间切换会到相应首页。
 
 默认不带 `--with-archives`，只构建 1.6.3；1.6.0 链至作者公开原站，1.5.8 链至历史入口（含作者原站、固定分支及下载；原旧站可能要求登录）。两种模式都只在本机生成文件，不会上传 GitHub 或启用 Pages。如要公开再分发历史网页、插图及第三方社区文字，请先核实其授权；本扩展不重新授权原资料。
 

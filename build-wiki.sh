@@ -18,7 +18,15 @@ build(){
  local version=$1 sha=$2 dest=$3 d="$work/$1"; mkdir -p "$d" "$dest"
  git -C "$work/repo" archive "$sha" .vitepress/config.mts .vitepress/theme about api-examples.md data index.md js pages public text toolscript package.json package-lock.json | tar -x -C "$d"
  python3 "$here/prepare-wiki.py" "$d" --site "$site" --version "$version" --archives "$archives"
- (cd "$d" && npm ci --ignore-scripts --no-audit --no-fund && node toolscript/build-data-index.js && node --max-old-space-size="${WIKI_BUILD_HEAP_MB:-4500}" node_modules/vitepress/bin/vitepress.js build)
+ (cd "$d"
+  npm ci --ignore-scripts --no-audit --no-fund
+  # Package the already lockfile-pinned upstream MathJax, avoiding an extra CDN dependency.
+  mkdir -p public/wiki-vendor/mathjax
+  cp -a node_modules/mathjax-full/es5/{tex-mml-chtml.js,input,output,a11y,adaptors,sre,ui} public/wiki-vendor/mathjax/
+  cp node_modules/mathjax-full/LICENSE public/wiki-vendor/mathjax/LICENSE
+  node toolscript/build-data-index.js
+  node node_modules/vitepress/bin/vitepress.js build
+ )
  cp -a "$d/.vitepress/dist/." "$dest/"
 }
 mkdir -p "$work/site"; build 1.6.3 "$main_sha" "$work/site"

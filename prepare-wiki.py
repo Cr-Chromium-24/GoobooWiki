@@ -20,23 +20,50 @@ c=anchor(c,'export default defineConfig({','// WIKI163:prepared\nexport default 
 if latest:
  c=c.replace("logo: '/logo.svg'","logo: '/icons/pickaxe.svg'")
  old="{ text: '1.6.0', link: '/pages/update/version/1.6.0/' }"; c=anchor(c,old,"{ text: '切换版本', link: '/pages/versions/' },\n        { text: '1.6.3', link: '"+up+"' },\n        "+old)
-# Preserve upstream SVG output, but release the per-formula temporary MathJax handler
-# and reuse renderings of identical formulae across data/index builds.
-c=anchor(c, "import mathjax3 from 'markdown-it-mathjax3'", "import mathjax3 from 'markdown-it-mathjax3'\nimport { mathjax } from 'mathjax-full/js/mathjax.js'")
+# Raw data pages have thousands of formulae. Keep the original Markdown table,
+# but let the game's wiki's native MathJax typeset its visible page in the browser.
+# Other markdown pages keep the original server-side formula renderer unchanged.
 c=anchor(c, 'md.use(mathjax3)', """md.use(mathjax3)
-      for (const rule of ['math_inline','math_block']) {
-        const cache = new Map(), render = md.renderer.rules[rule]
-        md.renderer.rules[rule] = (...params) => {
-          const key=params[0][params[1]].content
-          if (cache.has(key)) return cache.get(key)
-          const before=new Set(Array.from(mathjax.handlers, x=>x.item))
-          try { const html=render(...params); if(cache.size<400)cache.set(key,html); return html }
-          finally { for(const x of Array.from(mathjax.handlers)) if(!before.has(x.item)) mathjax.handlers.unregister(x.item) }
+      for (const key of ['math_inline','math_block']) {
+        const original = md.renderer.rules[key]
+        md.renderer.rules[key] = (...a) => {
+          if (!String(a[3]?.relativePath || '').startsWith('data/md/')) return original(...a)
+          const delim = key === 'math_block' ? '$$' : '$'
+          const latex = md.utils.escapeHtml(a[0][a[1]].content)
+          return '<span v-pre class="wiki-native-formula">'+delim+latex+delim+'</span>'
         }
       }""")
+c=anchor(c, "import path from 'path'", "import path from 'path'\nimport { existsSync } from 'node:fs'")
+remote="src: 'https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js'"
+c=anchor(c,remote,"src: existsSync(path.resolve(__dirname, '../public/wiki-vendor/mathjax/tex-mml-chtml.js')) ? "+repr(base+'wiki-vendor/mathjax/tex-mml-chtml.js')+" : 'https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.js'")
+f='.vitepress/theme/index.js'; theme=read(f)
+theme="import { nextTick, onMounted, watch } from 'vue'\nimport { inBrowser, useRoute } from 'vitepress'\n"+theme
+theme=anchor(theme,'...DefaultTheme,',"""...DefaultTheme,
+  setup() {
+    if (!inBrowser) return
+    const route = useRoute()
+    let serial = 0
+    function onPage() {
+      const n = ++serial
+      if (!route.path.includes('/data/md/')) return
+      let tries = 0
+      const run = () => {
+        if (n !== serial) return
+        const mj = window.MathJax
+        if (!mj?.typesetPromise) { if (++tries < 80) setTimeout(run, 150); return }
+        Promise.resolve(mj.startup?.promise).then(()=>{
+          if (n !== serial) return
+          const nodes = Array.from(document.querySelectorAll('.wiki-native-formula')).filter(el=>!el.querySelector('mjx-container'))
+          if(nodes.length) return mj.typesetPromise(nodes)
+        }).catch(e=>console.warn('MathJax: ',e))
+      }
+      nextTick(run)
+    }
+    onMounted(()=>{onPage(); watch(()=>route.path,onPage,{flush:'post'})})
+  },"""); write(f,theme)
 write('.vitepress/config.mts',c)
 f='.vitepress/theme/components/HomeLayout.vue';s=read(f);s=anchor(s,'<script setup>',"<script setup>\nimport { withBase } from 'vitepress'").replace(':href="card.link"',':href="withBase(card.link)"').replace(':src="card.iconSrc"',':src="withBase(card.iconSrc)"');write(f,s)
-if not latest:print('Historical build copy: only deployment paths and menu changed.');quit()
+if not latest:print('Historical texts/data/assets unchanged; added hosting, version navigation and on-page MathJax adapter.');quit()
 def article(k):return up+('' if k=='index' else k+'.html')
 def fix(s):return re.sub(r'\]\((index|versions|mining|horde|systems|treasure|farm)\.md\)',lambda m:']('+article(m[1])+')',s)
 summary=g['index'].split('## 1.6.0 的基础资料')[0].replace('# Gooboo 1.6.3 中文 Wiki','# Gooboo v1.6.3 更新信息')
