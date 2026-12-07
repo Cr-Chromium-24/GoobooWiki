@@ -1,0 +1,50 @@
+name: Publish Gooboo Wiki
+on:
+  push:
+    branches: [v1.6.3]
+    paths:
+      - .github/workflows/pages.yml
+      - build-wiki.sh
+      - prepare-wiki.py
+      - wiki-1.6.3.json
+  workflow_dispatch:
+concurrency:
+  group: gooboo-pages
+  cancel-in-progress: false
+permissions: {}
+jobs:
+  build:
+    if: github.ref == 'refs/heads/v1.6.3'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - uses: actions/configure-pages@v5
+      - name: Build all three Wiki versions
+        run: |
+          bash build-wiki.sh --with-archives --site https://cr-chromium-24.github.io/GoobooWiki/ --output _site
+          test -s _site/index.html
+          test -s _site/v1.6.0/index.html
+          test -s _site/v1.5.8/index.html
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
