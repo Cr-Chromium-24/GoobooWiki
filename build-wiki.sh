@@ -18,6 +18,27 @@ build(){
  local version=$1 sha=$2 dest=$3 d="$work/$1"; mkdir -p "$d" "$dest"
  git -C "$work/repo" archive "$sha" .vitepress/config.mts .vitepress/theme about api-examples.md data index.md js pages public text toolscript package.json package-lock.json | tar -x -C "$d"
  python3 "$here/prepare-wiki.py" "$d" --site "$site" --version "$version" --archives "$archives"
+ if [[ "$version" == 1.6.3 ]]; then
+  # This curated reader replaces only the current-version Horde data overview.
+  cp "$here/HordeOverview-1.6.3.vue" "$here/horde-data-1.6.3.json" "$d/pages/horde/"
+  cat > "$d/pages/horde/index.md" <<'HORDE_PAGE'
+---
+pageClass: full-width-page
+---
+<script setup>
+import HordeOverview from './HordeOverview-1.6.3.vue'
+import HordeFAQ from '@/text/horde-faq.md'
+import WikiPatchNotes from '@/text/v163-horde.md'
+</script>
+
+<WikiPatchNotes />
+
+<TwoSectionsLayout>
+  <template #data-section><HordeOverview /></template>
+  <template #faq-section><HordeFAQ /></template>
+</TwoSectionsLayout>
+HORDE_PAGE
+ fi
  (cd "$d"
   npm ci --ignore-scripts --no-audit --no-fund
   # Package the already lockfile-pinned upstream MathJax, avoiding an extra CDN dependency.
