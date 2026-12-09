@@ -1,14 +1,17 @@
 <script setup>
 import { computed, nextTick, onMounted, onBeforeUnmount, ref, watch } from 'vue'
-import data from './horde-data-1.6.3.json'
+// One reader for the current Wiki. Each route imports only its own semantic data.
+const props = defineProps({ rows: {type:Object,required:true}, catalog: {type:Object,default:null} })
+const data = props.rows
+const catalog = props.catalog
 
-const groups = [
+const groups = catalog?.groups ?? [
   { name: '装备', keys: ['equipment'] },
   { name: '职业', keys: ['adventurer','archer','assassin','cultist','knight','pirate'] },
   { name: '升级', keys: ['upgrade','upgradePrestige','upgrade2'] },
   { name: '探索', keys: ['tower','heirloom','achievement'] },
 ]
-const meta = {
+const meta = catalog?.meta ?? {
   equipment: ['装备与主动技能', '数值以 1 级装备、未叠层且未计熟练度为准。掉落率是最初可掉落区域的基础值；实际概率还受区域和角色属性影响。', ['被动效果', '主动技能']],
   ...Object.fromEntries(Object.entries({adventurer:'冒险家', archer:'弓箭手', assassin:'刺客', cultist:'邪教徒', knight:'骑士', pirate:'海盗'}).map(([key,title]) => [key,[title, '先看职业概况和自带技能，再按解锁等级查找后续选择。用「类型」可以只看战斗技能或被动。', ['效果','解锁','冷却','消耗']]])),
   upgrade: ['普通升级','先看每一级带来什么，再展开查价格、门槛与上限。',['升级效果','解锁条件']],
@@ -18,11 +21,13 @@ const meta = {
   heirloom: ['传家宝','普通传家宝从稀有战利品中取得；另有六件为塔内专属。基础效果按数量线性累加，突袭强化另计。',['获取条件','基础效果']],
   achievement: ['成就','查看成就统计的是什么，以及达到各级的条件。部分里程碑还能让指定升级在重置后保留。',['统计内容','前几级门槛']],
 }
-const anchor = k => k === 'equipment' ? 'v163-horde-equipment' : groups[1].keys.includes(k) ? 'v163-horde-fighterClass-'+k : 'modules-horde-'+k+'-table'
-const current=ref('equipment'), query=ref(''), filter=ref(''), limit=ref(12), top=ref(null)
+const anchor = k => catalog ? catalog.anchors[k] : k === 'equipment' ? 'v163-horde-equipment' : groups[1].keys.includes(k) ? 'v163-horde-fighterClass-'+k : 'modules-horde-'+k+'-table'
+const current=ref(groups[0].keys[0]), query=ref(''), filter=ref(''), limit=ref(12), top=ref(null)
 const group = computed(()=>groups.find(g=>g.keys.includes(current.value)))
 const entries = computed(()=>data[current.value])
 const tags = computed(()=>[...new Set(entries.value.map(x=>x.tag).filter(Boolean))])
+const filterLabel = computed(()=>catalog?.filters?.[current.value] ?? (group.value.name === '升级' ? '资源' : '类型'))
+const officialSource = computed(()=>catalog ? ('https://github.com/Tendsty/gooboo/blob/b775d125d5b67e845a32ed05df56694b085892aa/src/js/modules/'+current.value+'.js') : 'https://github.com/Tendsty/gooboo/tree/b775d125d5b67e845a32ed05df56694b085892aa/src/js/modules/horde')
 const terms = computed(()=>query.value.toLowerCase().trim().split(/\s+/).filter(Boolean))
 const results = computed(()=>entries.value.map((r,i)=>({r,i})).filter(({r})=>{
   if (filter.value && r.tag!==filter.value) return false
@@ -34,7 +39,19 @@ function split(r) {
   const preferred=meta[current.value][2]
   let main=r.fields.filter(([l])=>preferred.includes(l))
   if(!main.length) main=r.fields.slice(0,1)
-  return [main, r.fields.filter(f=>!main.includes(f))]
+  const rest=r.fields.filter(f=>!main.includes(f))
+  if(!catalog) return [main, rest] // Preserve the published Horde view.
+  const overflow=[]
+  const preview=main.map(([label,value])=>{
+    if(!Array.isArray(value) || value.length<=4) return [label,value]
+    // A seed box, for example, has 32 unlocks. Keep the row compact, but show
+    // matching lines first when the reader is searching for a specific effect.
+    const hits=terms.value.length ? value.filter(line=>terms.value.some(t=>line.toLowerCase().includes(t))) : []
+    const ordered=hits.length ? [...hits,...value.filter(line=>!hits.includes(line))] : value
+    overflow.push(['其余'+label+'（'+(value.length-2)+'项）',ordered.slice(2)])
+    return [label,ordered.slice(0,2)]
+  })
+  return [preview,[...overflow,...rest]]
 }
 function choose(k, link=true) {
   current.value=k; query.value=''; filter.value=''; limit.value=12
@@ -51,7 +68,7 @@ watch([query,filter],()=>{limit.value=12})
 </script>
 
 <template>
- <section ref="top" class="horde-guide" aria-label="部落数据查询">
+ <section ref="top" class="horde-guide" :aria-label="(catalog?.title ?? '部落')+'数据查询'">
   <div class="guide-nav" aria-label="选择分类" role="group">
    <button v-for="g in groups" :key="g.name" type="button" :aria-pressed="group===g" @click="choose(g.keys[0])">{{ g.name }}</button>
   </div>
@@ -64,7 +81,7 @@ watch([query,filter],()=>{limit.value=12})
   </div>
   <div class="tools">
    <label class="search"><span>在本表中搜索</span><input type="search" v-model="query" placeholder="输入名称、属性或效果"></label>
-   <label v-if="tags.length>1" class="filter"><span>{{ group.name==='升级' ? '资源' : '类型' }}</span><select v-model="filter"><option value="">全部</option><option v-for="t in tags" :key="t">{{ t }}</option></select></label>
+   <label v-if="tags.length>1" class="filter"><span>{{ filterLabel }}</span><select v-model="filter"><option value="">全部</option><option v-for="t in tags" :key="t">{{ t }}</option></select></label>
   </div>
   <p class="result-info" role="status" aria-live="polite">共 {{ results.length }} 条<span v-if="results.length>limit">，当前显示前 {{ limit }} 条</span></p>
   <table v-if="results.length" :key="current" class="records" :aria-label="meta[current][0]">
@@ -81,7 +98,7 @@ watch([query,filter],()=>{limit.value=12})
   </table>
   <div v-else class="empty">未找到符合条件的条目。<button type="button" @click="query='';filter=''">清除筛选</button></div>
   <button v-if="limit<results.length" class="more" type="button" @click="limit+=12">再显示 {{ Math.min(12,results.length-limit) }} 条</button>
-  <p class="source">数据版本 1.6.3 · <a href="https://github.com/Tendsty/gooboo/tree/b775d125d5b67e845a32ed05df56694b085892aa/src/js/modules/horde" target="_blank" rel="noopener noreferrer">核对游戏源码</a></p>
+  <p class="source">数据版本 1.6.3 · <a :href="officialSource" target="_blank" rel="noopener noreferrer">核对游戏源码</a></p>
  </section>
 </template>
 
